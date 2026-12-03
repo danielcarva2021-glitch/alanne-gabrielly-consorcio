@@ -1,600 +1,369 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Alanne Lima | Giga+ Fibra</title>
-
-<meta name="description" content="Conheça as opções de internet Giga+ Fibra. Atendimento comercial com Alanne Lima. Consulte planos e disponibilidade pelo WhatsApp.">
-
-<style>
-:root {
-  --roxo: #6425bd;
-  --roxo-escuro: #35106f;
-  --azul: #1876ed;
-  --claro: #f5f3fc;
-  --branco: #ffffff;
-  --texto: #25213a;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #fff;
-  color: var(--texto);
-}
-
-header {
-  background: #fff;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  box-shadow: 0 2px 15px rgba(0,0,0,.06);
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: 900;
-  color: var(--roxo);
-  letter-spacing: -1px;
-}
-
-.logo span {
-  color: var(--azul);
-}
-
-nav {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  text-decoration: none;
-  color: #373047;
-  font-weight: 600;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: var(--roxo);
-}
-
-.hero {
-  background: linear-gradient(120deg, #35106f, #6425bd, #1876ed);
-  color: white;
-  padding: 85px 8%;
-}
-
-.hero-content {
-  max-width: 1150px;
-  margin: auto;
-}
-
-.tag {
-  display: inline-block;
-  background: rgba(255,255,255,.16);
-  padding: 10px 17px;
-  border-radius: 30px;
-  font-size: 13px;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  font-size: clamp(34px, 5vw, 55px);
-  max-width: 720px;
-  line-height: 1.12;
-  margin: 0 0 20px;
-}
-
-.hero p {
-  font-size: 18px;
-  line-height: 1.7;
-  max-width: 650px;
-  color: #eee6ff;
-}
-
-.btn {
-  display: inline-block;
-  padding: 16px 27px;
-  background: white;
-  color: var(--roxo);
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 18px;
-  transition: .2s;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-}
-
-.btn-purple {
-  background: var(--roxo);
-  color: white;
-}
-
-section {
-  padding: 75px 8%;
-}
-
-.container {
-  max-width: 1150px;
-  margin: auto;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.section-title h2 {
-  font-size: 32px;
-  margin-bottom: 12px;
-}
-
-.section-title p {
-  color: #716b7e;
-  line-height: 1.6;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  padding: 30px;
-  background: white;
-  border-radius: 17px;
-  box-shadow: 0 8px 30px rgba(48,20,90,.08);
-  border: 1px solid #eee9f7;
-  transition: .2s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-}
-
-.card-icon {
-  font-size: 36px;
-  margin-bottom: 18px;
-}
-
-.card h3 {
-  color: var(--roxo);
-  font-size: 20px;
-}
-
-.card p {
-  line-height: 1.7;
-  color: #716b7e;
-  font-size: 15px;
-}
-
-.about {
-  background: var(--claro);
-}
-
-.about-content {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  align-items: center;
-  gap: 50px;
-}
-
-.profile {
-  background: linear-gradient(145deg, #6425bd, #1876ed);
-  padding: 45px 25px;
-  border-radius: 25px;
-  text-align: center;
-  color: white;
-}
-
-.profile-circle {
-  width: 115px;
-  height: 115px;
-  border-radius: 50%;
-  background: white;
-  color: var(--roxo);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 38px;
-  font-weight: bold;
-  margin: 0 auto 20px;
-}
-
-.about-text h2 {
-  font-size: 32px;
-  color: var(--roxo);
-}
-
-.about-text p {
-  line-height: 1.8;
-  color: #625d70;
-}
-
-.differentials {
-  background: white;
-}
-
-.coverage {
-  background: linear-gradient(120deg, #35106f, #6425bd);
-  color: white;
-  text-align: center;
-}
-
-.coverage h2 {
-  font-size: 34px;
-}
-
-.coverage p {
-  max-width: 650px;
-  margin: 15px auto;
-  line-height: 1.8;
-  color: #eee6ff;
-}
-
-.contact {
-  text-align: center;
-  background: var(--claro);
-}
-
-.contact h2 {
-  font-size: 32px;
-  color: var(--roxo);
-}
-
-.contact p {
-  line-height: 1.7;
-  color: #625d70;
-}
-
-footer {
-  background: #211238;
-  color: white;
-  padding: 35px 8%;
-  text-align: center;
-  font-size: 13px;
-}
-
-footer p {
-  line-height: 1.8;
-}
-
-.whatsapp {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  width: 62px;
-  height: 62px;
-  background: #25D366;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 5px 18px rgba(0,0,0,.25);
-  z-index: 999;
-}
-
-.whatsapp img {
-  width: 36px;
-}
-
-@media(max-width:768px) {
-  header {
-    justify-content: center;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero {
-    padding: 65px 7%;
-  }
-
-  section {
-    padding: 55px 7%;
-  }
-
-  .about-content {
-    grid-template-columns: 1fr;
-  }
-
-  .section-title h2,
-  .about-text h2 {
-    font-size: 26px;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#35106f">
+  <title>Alanne Lima | Consultora Giga+ Fibra</title>
+  <meta name="description" content="Conheça as opções da Giga+ Fibra com atendimento direto da Alanne Lima. Consulte cobertura, ofertas e planos pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --purple: #5420a5;
+      --purple-dark: #291052;
+      --purple-deep: #1c0b37;
+      --blue: #16a8f5;
+      --ink: #211a31;
+      --muted: #6f687d;
+      --pale: #f7f4fc;
+      --white: #fff;
+      --green: #20c86b;
+      --shadow: 0 18px 55px rgba(39, 14, 79, .12);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: #fff;
+      font-family: "DM Sans", Arial, sans-serif; line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1160px, calc(100% - 44px)); margin: 0 auto; }
+    .topbar {
+      background: var(--purple-dark); color: #eee8ff; font-size: 13px;
+      padding: 9px 0; text-align: center;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94);
+      backdrop-filter: blur(14px); border-bottom: 1px solid #eee8f6;
+    }
+    .nav {
+      min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+    .brand-mark {
+      width: 43px; height: 43px; display: grid; place-items: center; border-radius: 14px;
+      color: white; font: 800 23px Manrope, sans-serif;
+      background: linear-gradient(135deg, var(--purple), var(--blue));
+      box-shadow: 0 7px 18px rgba(84,32,165,.22);
+    }
+    .brand-name { font: 800 18px Manrope, sans-serif; letter-spacing: -.7px; line-height: 1.1; }
+    .brand-name span { color: var(--purple); }
+    .brand-caption { display: block; color: #81788e; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; margin-top: 4px; }
+    nav { display: flex; align-items: center; gap: 27px; }
+    nav a { text-decoration: none; color: #514960; font-size: 14px; font-weight: 700; }
+    nav a:hover { color: var(--purple); }
+    .nav-cta, .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      border: 0; border-radius: 999px; padding: 14px 21px; text-decoration: none;
+      font-weight: 800; transition: .2s ease; cursor: pointer;
+    }
+    .nav-cta, .btn-primary { background: var(--green); color: #073d20; box-shadow: 0 9px 22px rgba(32,200,107,.22); }
+    .nav-cta:hover, .btn:hover { transform: translateY(-2px); filter: brightness(1.03); }
+    .hero {
+      position: relative; overflow: hidden; color: white;
+      background:
+        radial-gradient(circle at 82% 20%, rgba(22,168,245,.3), transparent 27%),
+        radial-gradient(circle at 10% 90%, rgba(129,68,218,.34), transparent 32%),
+        linear-gradient(125deg, #1d0b3b 0%, #35106f 54%, #5420a5 100%);
+      padding: 86px 0 90px;
+    }
+    .hero:after {
+      content: ""; position: absolute; width: 430px; height: 430px; border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%; right: -140px; bottom: -260px; box-shadow: 0 0 0 45px rgba(255,255,255,.025), 0 0 0 95px rgba(255,255,255,.02);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 55px; align-items: center; position: relative; z-index: 1; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px; padding: 8px 13px;
+      border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.09);
+      border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+    }
+    .eyebrow i { width: 7px; height: 7px; background: #5ce69a; border-radius: 50%; box-shadow: 0 0 0 5px rgba(92,230,154,.12); }
+    h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
+    h1 { font-size: clamp(38px, 5vw, 61px); line-height: 1.07; letter-spacing: -2.4px; margin: 23px 0 20px; max-width: 680px; }
+    h1 span { color: #67caff; }
+    .hero-copy { color: #e7ddf7; font-size: 18px; max-width: 570px; line-height: 1.75; margin: 0 0 27px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { padding: 16px 23px; }
+    .btn-outline { color: white; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); }
+    .hero-note { margin-top: 20px; color: #c9b9e2; font-size: 13px; }
+    .hero-photo { position: relative; max-width: 480px; justify-self: end; }
+    .hero-photo img {
+      width: 100%; display: block; border-radius: 30px; object-fit: cover;
+      box-shadow: 0 25px 70px rgba(0,0,0,.34); border: 5px solid rgba(255,255,255,.18);
+    }
+    .photo-label {
+      position: absolute; left: -28px; bottom: 28px; background: white; color: var(--ink);
+      border-radius: 17px; padding: 14px 18px; box-shadow: var(--shadow); max-width: 235px;
+    }
+    .photo-label strong { display: block; font: 800 15px Manrope; }
+    .photo-label span { color: var(--muted); font-size: 12px; }
+    .trust-strip { background: white; border-bottom: 1px solid #f0ebf6; }
+    .trust-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; padding: 22px 0; }
+    .trust-item { display: flex; justify-content: center; align-items: center; gap: 11px; color: #514960; font-size: 14px; font-weight: 700; }
+    .trust-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; background: #f0e9fb; color: var(--purple); font-size: 19px; }
+    section { padding: 86px 0; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 42px; }
+    .kicker { color: var(--purple); text-transform: uppercase; font-size: 12px; font-weight: 800; letter-spacing: 1.7px; }
+    h2 { font-size: clamp(29px, 3.6vw, 42px); line-height: 1.15; letter-spacing: -1.3px; margin: 12px 0; }
+    .section-head p { color: var(--muted); margin: 0; font-size: 16px; }
+    .offers { background: var(--pale); }
+    .offer-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .offer-card {
+      background: white; border: 1px solid #eee7f7; border-radius: var(--radius); padding: 27px;
+      box-shadow: 0 9px 30px rgba(39,14,79,.05); transition: .2s;
+    }
+    .offer-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .offer-icon { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: #f0e9fb; font-size: 25px; }
+    .offer-card h3 { font-size: 20px; margin: 17px 0 8px; }
+    .offer-card p { color: var(--muted); font-size: 14px; margin: 0 0 19px; }
+    .text-link { color: var(--purple); text-decoration: none; font-size: 14px; font-weight: 800; }
+    .offer-foot { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 65px; }
+    .about-photo { position: relative; }
+    .about-photo img { width: 100%; display: block; border-radius: 28px; box-shadow: var(--shadow); }
+    .about-copy h2 { margin-top: 10px; }
+    .about-copy p { color: var(--muted); line-height: 1.8; }
+    .check-list { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; gap: 12px; }
+    .check-list li { display: flex; align-items: flex-start; gap: 10px; font-weight: 700; color: #4d465b; }
+    .check-list li span { color: #16a968; font-weight: 900; }
+    .steps { background: linear-gradient(180deg, #f8f5fd, #fff); }
+    .step-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .step { background: white; border: 1px solid #eee8f6; border-radius: 20px; padding: 25px; }
+    .step-number { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--purple); color: white; font-weight: 800; }
+    .step h3 { margin: 16px 0 7px; font-size: 18px; }
+    .step p { color: var(--muted); font-size: 14px; margin: 0; }
+    .coverage {
+      color: white; text-align: center; padding: 72px 0;
+      background: radial-gradient(circle at 85% 20%, rgba(22,168,245,.28), transparent 25%), linear-gradient(120deg, #241044, #5420a5);
+    }
+    .coverage h2 { max-width: 700px; margin: 0 auto 13px; }
+    .coverage p { max-width: 650px; margin: 0 auto 25px; color: #e4d9f4; }
+    .faq { max-width: 850px; margin: auto; }
+    details { border-bottom: 1px solid #eae4f2; padding: 18px 4px; }
+    summary { cursor: pointer; font-weight: 800; color: #382b4e; }
+    details p { color: var(--muted); margin: 12px 0 0; }
+    .final-cta { background: var(--pale); text-align: center; }
+    .final-box { background: white; border: 1px solid #eee7f7; border-radius: 28px; padding: 48px 25px; box-shadow: var(--shadow); }
+    .final-box p { color: var(--muted); margin: 0 auto 22px; max-width: 570px; }
+    footer { background: #1d0b37; color: #d9cfea; padding: 35px 0; text-align: center; font-size: 13px; }
+    footer strong { color: white; }
+    .footer-small { color: #a99aba; font-size: 12px; margin-top: 10px; }
+    .whatsapp-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 30; width: 62px; height: 62px;
+      display: grid; place-items: center; border-radius: 50%; background: var(--green);
+      box-shadow: 0 8px 25px rgba(0,0,0,.22); text-decoration: none; transition: .2s;
+    }
+    .whatsapp-float:hover { transform: translateY(-4px) scale(1.03); }
+    .whatsapp-float svg { width: 32px; height: 32px; fill: white; }
+    @media (max-width: 850px) {
+      nav { gap: 14px; } nav a { font-size: 13px; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-photo { justify-self: center; max-width: 540px; width: 100%; }
+      .hero-copy { max-width: 680px; }
+      .about-grid { gap: 35px; }
+      .about-photo { max-width: 520px; margin: auto; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: min(100% - 32px, 1160px); }
+      .nav { min-height: 70px; flex-wrap: wrap; padding: 12px 0; }
+      nav { order: 3; width: 100%; justify-content: space-between; gap: 8px; }
+      nav a { font-size: 12px; }
+      .nav-cta { padding: 11px 14px; font-size: 12px; }
+      .hero { padding: 58px 0 65px; }
+      h1 { letter-spacing: -1.5px; }
+      .hero-copy { font-size: 16px; }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .photo-label { left: 10px; bottom: 12px; padding: 11px 13px; }
+      .trust-grid { grid-template-columns: 1fr; gap: 12px; }
+      .trust-item { justify-content: flex-start; }
+      section { padding: 65px 0; }
+      .offer-grid, .step-grid { grid-template-columns: 1fr; }
+      .offer-card { padding: 23px; }
+      .final-box { padding: 35px 20px; }
+    }
+  </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">GIGA<span>+</span> FIBRA</div>
-
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#planos">Planos</a>
-    <a href="#vantagens">Vantagens</a>
-    <a href="#alanne">Atendimento</a>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="inicio">
-  <div class="hero-content">
-
-    <span class="tag">ATENDIMENTO COMERCIAL GIGA+ FIBRA</span>
-
-    <h1>Uma conexão melhor começa com a escolha certa!</h1>
-
-    <p>
-      Conheça as opções de internet da Giga+ Fibra
-      e encontre uma solução para sua casa.
-      Conte comigo para conhecer os planos e tirar suas dúvidas.
-    </p>
-
-    <a class="btn"
-       href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Gostaria%20de%20conhecer%20os%20planos%20da%20Giga%2B%20Fibra."
-       target="_blank">
-       Conhecer os planos
-    </a>
-
-  </div>
-</section>
-
-<section id="planos">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Internet para diferentes necessidades</h2>
-      <p>
-        Conheça algumas das soluções disponíveis na Giga+ Fibra.
-      </p>
-    </div>
-
-    <div class="cards">
-
-      <div class="card">
-        <div class="card-icon">🚀</div>
-        <h3>Internet Fibra</h3>
-        <p>
-          Conectividade para navegar, estudar, trabalhar,
-          assistir e aproveitar seus momentos online.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📺</div>
-        <h3>Internet + Streaming</h3>
-        <p>
-          Opções de internet combinadas com serviços
-          de entretenimento, conforme a oferta disponível.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🎮</div>
-        <h3>Internet Gamer</h3>
-        <p>
-          Soluções para quem gosta de jogar online
-          e busca uma experiência de conexão de qualidade.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📡</div>
-        <h3>Wi-Fi 6</h3>
-        <p>
-          Tecnologia que proporciona melhor desempenho
-          e conexão com vários dispositivos simultaneamente.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🎬</div>
-        <h3>GIGA+ TV</h3>
-        <p>
-          Entretenimento com canais ao vivo e conteúdos
-          sob demanda em dispositivos compatíveis.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🏢</div>
-        <h3>Para empresas</h3>
-        <p>
-          Soluções de conectividade para atender
-          às necessidades do ambiente empresarial.
-        </p>
-      </div>
-
-    </div>
-
-    <div style="text-align:center;margin-top:35px;">
-      <a class="btn btn-purple"
-         href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Quero%20saber%20quais%20planos%20est%C3%A3o%20dispon%C3%ADveis."
-         target="_blank">
-         Consultar planos pelo WhatsApp
+  <div class="topbar">Atendimento comercial direto com a Alanne Lima • Giga+ Fibra</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Alanne Lima - início">
+        <span class="brand-mark">A</span>
+        <span><span class="brand-name">Alanne <span>Lima</span></span><small class="brand-caption">CONSULTORA GIGA+ FIBRA</small></span>
       </a>
+      <nav aria-label="Navegação principal">
+        <a href="#solucoes">Soluções</a>
+        <a href="#alanne">Quem sou</a>
+        <a href="#como-funciona">Como contratar</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Quero%20conhecer%20as%20ofertas%20da%20Giga%2B." target="_blank" rel="noopener">Falar com a Alanne ↗</a>
     </div>
+  </header>
 
-  </div>
-</section>
-
-<section class="about" id="alanne">
-  <div class="container about-content">
-
-    <div class="profile">
-      <div class="profile-circle">AL</div>
-      <h2>Alanne Lima</h2>
-      <p>Atendimento Comercial</p>
-      <strong>Giga+ Fibra</strong>
-    </div>
-
-    <div class="about-text">
-      <h2>Prazer, sou a Alanne!</h2>
-
-      <p>
-        Meu trabalho é ajudar você a conhecer as opções
-        da Giga+ Fibra e encontrar um plano que faça sentido
-        para suas necessidades.
-      </p>
-
-      <p>
-        Estou à disposição para apresentar as ofertas,
-        esclarecer dúvidas e auxiliar no processo de contratação.
-      </p>
-
-      <p>
-        Será um prazer atender você!
-      </p>
-
-      <a class="btn btn-purple"
-         href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Gostaria%20de%20receber%20atendimento."
-         target="_blank">
-         Falar com a Alanne
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<section class="differentials" id="vantagens">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Mais conexão no seu dia a dia</h2>
-      <p>
-        Tecnologia para acompanhar sua rotina,
-        seus momentos de lazer e suas atividades.
-      </p>
-    </div>
-
-    <div class="cards">
-
-      <div class="card">
-        <div class="card-icon">💻</div>
-        <h3>Trabalho e estudos</h3>
-        <p>
-          Mais possibilidades para suas atividades
-          e compromissos online.
-        </p>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><i></i> Atendimento próximo e personalizado</div>
+          <h1>Uma internet que combina com sua vida. <span>Uma consultora para ajudar você.</span></h1>
+          <p class="hero-copy">Oi, eu sou a Alanne! Posso apresentar as opções da Giga+ Fibra, consultar a cobertura no seu endereço e ajudar você a encontrar uma oferta que faça sentido para sua casa ou empresa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Quero%20consultar%20as%20ofertas%20dispon%C3%ADveis." target="_blank" rel="noopener">💬 Quero conhecer as ofertas</a>
+            <a class="btn btn-outline" href="#solucoes">Conhecer as soluções</a>
+          </div>
+          <div class="hero-note">Sem complicação: tire suas dúvidas diretamente comigo pelo WhatsApp.</div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/alanne-gigamais.png" alt="Alanne Lima, consultora comercial da Giga+ Fibra">
+          <div class="photo-label"><strong>Alanne Lima</strong><span>Atendimento comercial • Giga+ Fibra</span></div>
+        </div>
       </div>
+    </section>
 
-      <div class="card">
-        <div class="card-icon">🍿</div>
-        <h3>Entretenimento</h3>
-        <p>
-          Aproveite filmes, séries e conteúdos
-          disponíveis nos serviços contratados.
-        </p>
+    <div class="trust-strip">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><span class="trust-icon">💬</span> Atendimento direto pelo WhatsApp</div>
+        <div class="trust-item"><span class="trust-icon">📍</span> Consulta de cobertura por endereço</div>
+        <div class="trust-item"><span class="trust-icon">🤝</span> Ajuda para escolher sua oferta</div>
       </div>
-
-      <div class="card">
-        <div class="card-icon">📱</div>
-        <h3>Conectividade</h3>
-        <p>
-          Conecte seus dispositivos e aproveite
-          as possibilidades do mundo digital.
-        </p>
-      </div>
-
     </div>
 
-  </div>
-</section>
+    <section class="offers" id="solucoes">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Encontre sua conexão</span>
+          <h2>O que você procura para sua rotina?</h2>
+          <p>Conheça algumas das soluções que podem estar disponíveis na Giga+ Fibra. A Alanne consulta as ofertas e condições para sua região.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <div class="offer-icon">🚀</div>
+            <h3>Internet fibra</h3>
+            <p>Para navegar, estudar, trabalhar, assistir a vídeos e conectar os dispositivos da casa.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Quero%20conhecer%20as%20op%C3%A7%C3%B5es%20de%20internet%20fibra.">Consultar opções →</a>
+          </article>
+          <article class="offer-card">
+            <div class="offer-icon">📺</div>
+            <h3>Internet e entretenimento</h3>
+            <p>Consulte combinações e serviços de entretenimento disponíveis junto às ofertas.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Quero%20saber%20sobre%20internet%20e%20entretenimento.">Ver combinações →</a>
+          </article>
+          <article class="offer-card">
+            <div class="offer-icon">🎮</div>
+            <h3>Para jogar e curtir</h3>
+            <p>Converse com a Alanne sobre as opções de conexão para sua experiência online.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Quero%20uma%20op%C3%A7%C3%A3o%20de%20internet%20para%20jogar%20online.">Consultar opções →</a>
+          </article>
+          <article class="offer-card">
+            <div class="offer-icon">📶</div>
+            <h3>Wi-Fi e tecnologia</h3>
+            <p>Veja quais equipamentos e tecnologias, como Wi-Fi 6, estão incluídos nas ofertas disponíveis.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Quero%20saber%20sobre%20Wi-Fi%206%20e%20equipamentos.">Tirar dúvidas →</a>
+          </article>
+          <article class="offer-card">
+            <div class="offer-icon">🎬</div>
+            <h3>GIGA+ TV</h3>
+            <p>Consulte disponibilidade, conteúdos e condições dos serviços de TV e entretenimento.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Quero%20conhecer%20a%20GIGA%2B%20TV.">Quero saber mais →</a>
+          </article>
+          <article class="offer-card">
+            <div class="offer-icon">🏢</div>
+            <h3>Internet para empresas</h3>
+            <p>Converse sobre alternativas de conectividade para as necessidades do seu negócio.</p>
+            <a class="text-link" href="https://wa.me/5511976141767?text=Oi%2C%20Alanne!%20Preciso%20de%20internet%20para%20minha%20empresa.">Consultar soluções →</a>
+          </article>
+        </div>
+        <p class="offer-foot">Planos, velocidades, benefícios, preços e disponibilidade variam conforme o endereço e as condições comerciais vigentes.</p>
+      </div>
+    </section>
 
-<section class="coverage">
-  <div class="container">
+    <section id="alanne">
+      <div class="wrap about-grid">
+        <div class="about-photo">
+          <img src="assets/alanne-gigamais.png" alt="Alanne Lima sorrindo em ambiente com identidade visual Giga+ Fibra">
+        </div>
+        <div class="about-copy">
+          <span class="kicker">Pode contar comigo</span>
+          <h2>Prazer, sou a Alanne!</h2>
+          <p>Quero tornar sua escolha mais simples. Meu papel é entender o que você precisa, apresentar as opções da Giga+ Fibra e ajudar com as dúvidas durante o atendimento comercial.</p>
+          <p>Seja para sua casa ou empresa, podemos conversar e verificar juntos qual oferta está disponível para o seu endereço.</p>
+          <ul class="check-list">
+            <li><span>✓</span> Atendimento próximo e atencioso</li>
+            <li><span>✓</span> Explicação clara das opções e condições</li>
+            <li><span>✓</span> Consulta de cobertura e disponibilidade</li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Conversar com a Alanne</a>
+        </div>
+      </div>
+    </section>
 
-    <h2>Será que a Giga+ chega até você?</h2>
+    <section class="steps" id="como-funciona">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">É simples assim</span>
+          <h2>Do primeiro contato à escolha do plano</h2>
+          <p>Você conversa diretamente com a Alanne e recebe orientação para consultar as opções disponíveis.</p>
+        </div>
+        <div class="step-grid">
+          <article class="step"><div class="step-number">1</div><h3>Chame no WhatsApp</h3><p>Conte o que você procura e informe o endereço onde deseja instalar.</p></article>
+          <article class="step"><div class="step-number">2</div><h3>Consulte a cobertura</h3><p>A Alanne verifica a disponibilidade e apresenta as ofertas para sua região.</p></article>
+          <article class="step"><div class="step-number">3</div><h3>Escolha com confiança</h3><p>Tire suas dúvidas e avalie as condições antes de seguir com a contratação.</p></article>
+        </div>
+      </div>
+    </section>
 
-    <p>
-      Consulte a disponibilidade de internet
-      no seu endereço e conheça as ofertas
-      disponíveis para sua região.
-    </p>
+    <section class="coverage">
+      <div class="wrap">
+        <span class="kicker" style="color:#8bd8ff">Vamos verificar?</span>
+        <h2>Será que a Giga+ Fibra está disponível no seu endereço?</h2>
+        <p>Envie seu bairro e endereço pelo WhatsApp. A Alanne consulta a cobertura e explica quais ofertas podem atender você.</p>
+        <a class="btn btn-primary" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Quero%20consultar%20a%20cobertura%20da%20Giga%2B%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">📍 Consultar minha cobertura</a>
+      </div>
+    </section>
 
-    <a class="btn"
-       href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Gostaria%20de%20consultar%20a%20cobertura%20da%20Giga%2B%20no%20meu%20endere%C3%A7o."
-       target="_blank">
-       Consultar cobertura
-    </a>
+    <section id="duvidas">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Pode perguntar</span>
+          <h2>Dúvidas frequentes</h2>
+          <p>Se sua dúvida não estiver aqui, a Alanne pode ajudar pelo WhatsApp.</p>
+        </div>
+        <div class="faq">
+          <details><summary>Como sei se existe cobertura no meu endereço?</summary><p>Entre em contato com a Alanne e envie seu endereço completo. A disponibilidade precisa ser consultada para cada local.</p></details>
+          <details><summary>Onde vejo os preços e velocidades dos planos?</summary><p>As ofertas e condições podem variar por região e período. A Alanne pode consultar os valores, velocidades e benefícios vigentes para seu endereço.</p></details>
+          <details><summary>Posso tirar dúvidas antes de contratar?</summary><p>Sim. Você pode conversar com a Alanne, conhecer as opções e esclarecer suas dúvidas antes de decidir.</p></details>
+          <details><summary>O atendimento é feito diretamente com a Alanne?</summary><p>Sim. Este site é um canal de apresentação do atendimento comercial da Alanne. Ao clicar nos botões, você será direcionado ao WhatsApp informado.</p></details>
+        </div>
+      </div>
+    </section>
 
-  </div>
-</section>
+    <section class="final-cta">
+      <div class="wrap">
+        <div class="final-box">
+          <span class="kicker">Sua próxima conexão começa aqui</span>
+          <h2>Vamos encontrar uma opção para você?</h2>
+          <p>Me chame no WhatsApp. Vou ajudar você a conhecer as ofertas da Giga+ Fibra e consultar a disponibilidade na sua região.</p>
+          <a class="btn btn-primary" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Quero%20conhecer%20as%20ofertas%20da%20Giga%2B%20Fibra." target="_blank" rel="noopener">💬 Falar com a Alanne agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section class="contact">
-  <div class="container">
+  <footer>
+    <div class="wrap">
+      <strong>Alanne Lima</strong> • Atendimento Comercial Giga+ Fibra
+      <div class="footer-small">Este é um canal pessoal de atendimento comercial. A contratação, os planos, preços, benefícios e a disponibilidade estão sujeitos às condições oficiais da Giga+ Fibra para cada região.</div>
+      <div class="footer-small">© 2026 Alanne Lima</div>
+    </div>
+  </footer>
 
-    <h2>Vamos conversar?</h2>
-
-    <p>
-      Entre em contato comigo pelo WhatsApp.
-      Será um prazer apresentar as opções
-      e ajudar você a encontrar seu plano.
-    </p>
-
-    <a class="btn btn-purple"
-       href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Vim%20pelo%20seu%20site%20e%20quero%20conhecer%20a%20Giga%2B%20Fibra."
-       target="_blank">
-       Conversar pelo WhatsApp
-    </a>
-
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="logo" style="color:white;">GIGA<span style="color:#54a5ff;">+</span> FIBRA</div>
-
-  <p>
-    Alanne Lima | Atendimento Comercial<br>
-    Giga+ Fibra
-  </p>
-
-  <p>
-    Informações sobre planos, valores e disponibilidade
-    devem ser confirmadas conforme as condições da região.
-  </p>
-
-  <p>© 2026 - Alanne Lima</p>
-</footer>
-
-<a class="whatsapp"
-   href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
-   target="_blank"
-   aria-label="Falar com Alanne pelo WhatsApp">
-
-  <img
-    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-    alt="WhatsApp">
-
-</a>
-
+  <a class="whatsapp-float" href="https://wa.me/5511976141767?text=Ol%C3%A1%2C%20Alanne!%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" aria-label="Conversar com Alanne pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 3.1 23.7L1 31l7.5-2A15.2 15.2 0 1 0 16 .8zm0 27.6c-2.4 0-4.7-.7-6.7-2l-.5-.3-4.4 1.2 1.2-4.3-.3-.5A12.4 12.4 0 1 1 16 28.4zm6.8-9.3c-.4-.2-2.3-1.1-2.7-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.8-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.1 6.5 5.7.9.4 1.6.6 2.1.7.9.3 1.8.2 2.4.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.1-.4-.3-.8-.5z"/></svg>
+  </a>
 </body>
 </html>
-```
